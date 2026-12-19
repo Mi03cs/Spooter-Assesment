@@ -1,0 +1,15 @@
+# Python 3.12
+# Data preparation and modeling
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.11.4
+scikit-learn==1.7.2
+threadpoolctl==3.6.0
+
+# EDA and the December chart
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Jupyter Notebook and the Python kernel
+notebook==7.5.2
+ipykernel==7.1.0
